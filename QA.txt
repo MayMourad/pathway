@@ -1,0 +1,29 @@
+PASS | modular bundle initialization (inlined for test)
+PASS | 59 real catalogue records
+PASS | unique stable IDs
+PASS | HTTPS source on every record
+PASS | pagination starts at nine
+PASS | pagination next nine
+PASS | multi-token search
+PASS | search clear
+PASS | organizer filter
+PASS | combined interest filter
+PASS | funded filter
+PASS | new record filter
+PASS | 10 dated open calls
+PASS | 45 programmes separate
+PASS | save new record
+PASS | simulated localStorage restoration
+PASS | source library search
+PASS | new record expiry
+PASS | expired reminder not available
+PASS | mobile no overflow
+PASS | no runtime errors modular
+PASS | standalone renders
+PASS | UAE date boundary
+PASS | NYU exact cutoff
+PASS | MBZUAI scheduled opening
+PASS | conflict retained
+PASS | new citizenship rule
+PASS | new programme no invented opening
+PASS | existing known eligibility
